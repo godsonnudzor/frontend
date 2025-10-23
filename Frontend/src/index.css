@@ -1,0 +1,14 @@
+/*
+	The following directives require Tailwind CSS and PostCSS processing.
+	Make sure your build tool is configured to use Tailwind CSS.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Project global styles */
+
+
+
+
+

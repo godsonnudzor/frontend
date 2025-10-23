@@ -1,0 +1,13 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "Git Bash (path)": {
+      "path": "C:\\Users\\godson\\AppData\\Local\\Programs\\Git\\bin\\bash.exe",
+      "args": ["--login", "-i"]
+    },
+    "Git Bash": {
+      "source": "Git Bash"
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash (path)",
+  "terminal.integrated.shell.windows": "C:\\Users\\godson\\AppData\\Local\\Programs\\Git\\bin\\bash.exe"
+}
